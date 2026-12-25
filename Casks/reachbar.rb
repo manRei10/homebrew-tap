@@ -1,6 +1,6 @@
 cask "reachbar" do
-  version "1.0.1"
-  sha256 "e2b92fdfb8b415de92e0798b160ecba91982c63ad22ae937ec2740867e483d85"
+  version "1.0.2"
+  sha256 "b1b9d34e78f030f9a5035b6df9263133b5c9304aafeb44a848ad59734ccc0736"
 
   url "https://pbklkozosqerucq8.public.blob.vercel-storage.com/ReachBar-#{version}.dmg"
   name "ReachBar"
