@@ -1,8 +1,8 @@
 cask "under" do
-  version "1.1.0"
-  sha256 "0ed6d656875b73d85336513088499b3ff4fad6b57f9bb1dab8e6e9a196dcdf5c"
+  version "1.2.0"
+  sha256 "a898f5c8ed34001873d2f27685cbb5f09f084dfafa3b68cf1b523453760076e9"
 
-  url "https://pbklkozosqerucq8.public.blob.vercel-storage.com/Under-1.1.0.dmg"
+  url "https://pbklkozosqerucq8.public.blob.vercel-storage.com/Under-#{version}.dmg"
   name "Under"
   desc "Hold Option and scroll over any window to flip overlapping Mac windows"
   homepage "https://manreilab.vercel.app/under"
