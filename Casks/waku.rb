@@ -1,10 +1,10 @@
 cask "waku" do
-  version "2.1.0"
-  sha256 "63d592509967f6ddbec2a1e5bda8b0ea90920b26c0afd6c5ff54e3cc30bbab26"
+  version "2.2.0"
+  sha256 "fcb969a29123730a8d837346aa78bd76a8c74dfd92690c57b69c699c9aa8dc85"
 
-  url "https://pbklkozosqerucq8.public.blob.vercel-storage.com/Waku-2.1.0.dmg"
+  url "https://pbklkozosqerucq8.public.blob.vercel-storage.com/Waku-#{version}.dmg"
   name "Waku"
-  desc "Magnet-style edge snapping and 1-click multi-window workspace restore for macOS"
+  desc "Named macOS desktops with drag-to-snap multi-monitor composer, open URL/folder targets, and Dock shortcuts"
   homepage "https://manreilab.vercel.app/waku"
 
   depends_on macos: ">= :sonoma"
@@ -12,7 +12,6 @@ cask "waku" do
   app "Waku.app"
 
   zap trash: [
-    "~/.config/waku",
     "~/Library/Application Support/Waku",
     "~/Library/Preferences/com.manreilab.waku.plist",
   ]
