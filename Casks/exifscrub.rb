@@ -1,10 +1,10 @@
 cask "exifscrub" do
-  version "2.0.1"
-  sha256 "e6d84e4692ce25846e320fb07b9ad4be0e289d786dbbca4a1404101495fc4ffc"
+  version "3.0.0"
+  sha256 "45259fa92ae0295772e09e6ec591a14c028a36c556f47f439cfa70007b778c8e"
 
-  url "https://pbklkozosqerucq8.public.blob.vercel-storage.com/ExifScrub-2.0.1.dmg"
+  url "https://pbklkozosqerucq8.public.blob.vercel-storage.com/ExifScrub-#{version}.dmg"
   name "ExifScrub"
-  desc "Drop images or scrub clipboard to strip GPS, EXIF, and Maker metadata offline"
+  desc "Privacy X-Ray Inspector and lossless EXIF scrubber with selective ICC/orientation keep"
   homepage "https://manreilab.vercel.app/exifscrub"
 
   depends_on macos: ">= :sonoma"
