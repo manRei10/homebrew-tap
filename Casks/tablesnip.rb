@@ -1,10 +1,10 @@
 cask "tablesnip" do
-  version "1.0.0"
-  sha256 "d1b44777e78b898ec3e50d5af23b3d3f44ef54631c8fbc5b2525b53dc68bc1dd"
+  version "2.0.0"
+  sha256 "10fa63f1db5096ea5ac306dcf5a0cff872733fc32de8c733f11bf8705bd083e8"
 
   url "https://pbklkozosqerucq8.public.blob.vercel-storage.com/TableSnip-#{version}.dmg"
   name "TableSnip"
-  desc "Drag any table on screen and paste clean rows and columns into spreadsheets"
+  desc "Menu-bar-first screen table OCR with instant crosshair snip and grid reconstruction"
   homepage "https://manreilab.vercel.app/tablesnip"
 
   depends_on macos: ">= :sonoma"
